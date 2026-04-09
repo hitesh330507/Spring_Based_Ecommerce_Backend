@@ -1,0 +1,36 @@
+# Target directory (built artifacts) - but allow JAR files
+target/
+!target/*.jar
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# Docker
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Documentation
+README.md
+*.md
+
+# Logs
+logs
+*.log
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Test files
+src/test/
